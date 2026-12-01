@@ -4,7 +4,7 @@ A hands-on Juniper SRX lab that proves, with a flow trace, the order in which th
 
 ## Topology
 
-Topology image will be added under [`docs/images/`](docs/images/).
+![Destination NAT Topology](docs/images/Destination%20NAT%20Topology.svg)
 
 ## SRX Advanced NAT series
 
